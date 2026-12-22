@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+# your own recorded packs stay local unless you add them on purpose
+packs/*/
+!packs/README.txt
