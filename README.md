@@ -4,8 +4,6 @@
 
 Every key you press plays a **real recording of a real mechanical keyboard**, press and release, in about 20 ms through WASAPI low-latency audio. It's fully manual: **you** switch it on and off.
 
-**[▶ Watch the demo (29 s, sound on)](https://raw.githubusercontent.com/singhemendra05/keyclack/media/media/KeyClack_reel.mp4)**
-
 ## Features
 
 - **6 real switch packs**, studio recordings by [Mechvibes](https://mechvibes.com):
